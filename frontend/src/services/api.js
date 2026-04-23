@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://lost-found-mern-q06g.onrender.com"
+  baseURL: "https://lost-found-mern-q06g.onrender.com/api"
 });
 
 API.interceptors.request.use((req) => {
